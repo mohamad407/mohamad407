@@ -30,15 +30,9 @@ I'm a full stack developer and M.Tech Software Engineering student at VIT Vellor
 
 <div align="center">
 
-<h3 align="center">— SELECTED WORK —</h3>
+<img src="./assets/work.svg" alt="Selected work: DevTrack AI, RevisionIQ, VMart, Note Share, Freelancing Platform" width="100%" />
 
 </div>
-
-| Project | Description | Stack |
-|:--------|:------------|:------|
-| **VMart** | Student marketplace for buying and selling within campus, with secure auth and image uploads | Node.js · MongoDB · Firebase Auth · Cloudinary |
-| **Note Share** | Platform for sharing study material between students, with organized access to notes | Node.js · MongoDB |
-| **Freelancing Platform** | Two-sided marketplace connecting freelancers and clients, with project posting and service management | Node.js · MongoDB |
 
 <sub>More work and live demos on my [portfolio](https://asif-portfolio-as.vercel.app/) and [GitHub repositories](https://github.com/mohamad407?tab=repositories).</sub>
 
