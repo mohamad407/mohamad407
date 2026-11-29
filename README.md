@@ -24,17 +24,9 @@ I'm a full stack developer and M.Tech Software Engineering student at VIT Vellor
 
 <div align="center">
 
-<h3 align="center">— TECH STACK —</h3>
+<img src="./assets/stack.svg" alt="Tech stack: JavaScript, HTML5, CSS3, Tailwind CSS, Node.js, Express.js, MongoDB, Firebase, LangChain, Google Gemini, Cloudinary" width="100%" />
 
 </div>
-
-| | |
-|:--|:--|
-| **Languages** | JavaScript · HTML5 · CSS3 |
-| **Frontend** | Tailwind CSS |
-| **Backend** | Node.js · Express.js |
-| **Databases** | MongoDB · Firebase |
-| **AI & Cloud** | LangChain · Google Gemini · Cloudinary |
 
 <div align="center">
 
