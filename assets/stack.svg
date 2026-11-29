@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" aria-label="Tech stack: JavaScript, HTML5, CSS3, Tailwind CSS, Node.js, Express.js, MongoDB, Firebase, LangChain, Google Gemini, Cloudinary" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+ .tx{fill:#4a1212} .cat{fill:#7f1d1d} .ttl{fill:#7f1d1d} .hair{stroke:#7f1d1d;stroke-opacity:.18} .sh{fill:#fff;fill-opacity:.7} .ln{stroke:#7f1d1d;stroke-opacity:.4} .dm{fill:#9b1c1c}
+ @media (prefers-color-scheme: dark){
+  .tx{fill:#f6e4e0} .cat{fill:#e8837c} .ttl{fill:#e8837c} .hair{stroke:#e8837c;stroke-opacity:.25} .sh{fill:#fff;fill-opacity:.16} .ln{stroke:#e8837c;stroke-opacity:.5} .dm{fill:#e8837c}
+ }
+</style>
+<defs><clipPath id="c0"><rect x="240" y="83" width="126" height="34" rx="17"/><rect x="380" y="83" width="85" height="34" rx="17"/><rect x="479" y="83" width="76" height="34" rx="17"/></clipPath><clipPath id="c1"><rect x="240" y="137" width="142" height="34" rx="17"/></clipPath><clipPath id="c2"><rect x="240" y="191" width="101" height="34" rx="17"/><rect x="355" y="191" width="126" height="34" rx="17"/></clipPath><clipPath id="c3"><rect x="240" y="245" width="101" height="34" rx="17"/><rect x="355" y="245" width="109" height="34" rx="17"/></clipPath><clipPath id="c4"><rect x="240" y="299" width="117" height="34" rx="17"/><rect x="371" y="299" width="150" height="34" rx="17"/><rect x="535" y="299" width="126" height="34" rx="17"/></clipPath></defs>
+<g font-family="Georgia, 'Times New Roman', serif">
+  <line x1="60" y1="34" x2="330" y2="34" class="ln" stroke-width="1" stroke-dasharray="270" stroke-dashoffset="270"><animate attributeName="stroke-dashoffset" from="270" to="0" dur="1s" begin="0s" fill="freeze"/></line>
+  <line x1="570" y1="34" x2="840" y2="34" class="ln" stroke-width="1" stroke-dasharray="270" stroke-dashoffset="-270"><animate attributeName="stroke-dashoffset" from="-270" to="0" dur="1s" begin="0s" fill="freeze"/></line>
+  <rect x="342" y="30" width="8" height="8" class="dm" transform="rotate(45 346 34)"/>
+  <rect x="550" y="30" width="8" height="8" class="dm" transform="rotate(45 554 34)"/>
+  <text x="450" y="39" text-anchor="middle" font-size="14" letter-spacing="6" class="ttl">TECH STACK</text>
+</g>
+<g font-family="Georgia, 'Times New Roman', serif">
+<line x1="60" y1="130" x2="840" y2="130" class="hair" stroke-width="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.20s" fill="freeze"/></line>
+<text x="60" y="105" font-size="12" letter-spacing="4" class="cat" opacity="0">LANGUAGES<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.20s" fill="freeze"/></text>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.35s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="240" y="83" width="126" height="34" rx="17" fill="#b22222" fill-opacity="0.10" stroke="#b22222" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="258" cy="100" r="3.2" fill="#b22222"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.05s" repeatCount="indefinite"/></circle>
+  <text x="270" y="105" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">JavaScript</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.50s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="380" y="83" width="85" height="34" rx="17" fill="#b22222" fill-opacity="0.10" stroke="#b22222" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="398" cy="100" r="3.2" fill="#b22222"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.20s" repeatCount="indefinite"/></circle>
+  <text x="410" y="105" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">HTML5</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.65s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="0.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="479" y="83" width="76" height="34" rx="17" fill="#b22222" fill-opacity="0.10" stroke="#b22222" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="497" cy="100" r="3.2" fill="#b22222"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.35s" repeatCount="indefinite"/></circle>
+  <text x="509" y="105" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">CSS3</text>
+</g>
+<g clip-path="url(#c0)"><rect y="80" width="46" height="40" class="sh" transform="skewX(-20)" x="-120">
+  <animate attributeName="x" values="-120;900;900" keyTimes="0;0.35;1" dur="6s" begin="3.20s" repeatCount="indefinite"/></rect></g>
+<line x1="60" y1="184" x2="840" y2="184" class="hair" stroke-width="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.50s" fill="freeze"/></line>
+<text x="60" y="159" font-size="12" letter-spacing="4" class="cat" opacity="0">FRONTEND<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.50s" fill="freeze"/></text>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.65s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="0.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="240" y="137" width="142" height="34" rx="17" fill="#d4524b" fill-opacity="0.10" stroke="#d4524b" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="258" cy="154" r="3.2" fill="#d4524b"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.35s" repeatCount="indefinite"/></circle>
+  <text x="270" y="159" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Tailwind CSS</text>
+</g>
+<g clip-path="url(#c1)"><rect y="134" width="46" height="40" class="sh" transform="skewX(-20)" x="-120">
+  <animate attributeName="x" values="-120;900;900" keyTimes="0;0.35;1" dur="6s" begin="3.70s" repeatCount="indefinite"/></rect></g>
+<line x1="60" y1="238" x2="840" y2="238" class="hair" stroke-width="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.80s" fill="freeze"/></line>
+<text x="60" y="213" font-size="12" letter-spacing="4" class="cat" opacity="0">BACKEND<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.80s" fill="freeze"/></text>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.95s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="0.95s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="240" y="191" width="101" height="34" rx="17" fill="#9b1c1c" fill-opacity="0.10" stroke="#9b1c1c" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="258" cy="208" r="3.2" fill="#9b1c1c"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.65s" repeatCount="indefinite"/></circle>
+  <text x="270" y="213" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Node.js</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.10s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.10s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="355" y="191" width="126" height="34" rx="17" fill="#9b1c1c" fill-opacity="0.10" stroke="#9b1c1c" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="373" cy="208" r="3.2" fill="#9b1c1c"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.80s" repeatCount="indefinite"/></circle>
+  <text x="385" y="213" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Express.js</text>
+</g>
+<g clip-path="url(#c2)"><rect y="188" width="46" height="40" class="sh" transform="skewX(-20)" x="-120">
+  <animate attributeName="x" values="-120;900;900" keyTimes="0;0.35;1" dur="6s" begin="4.20s" repeatCount="indefinite"/></rect></g>
+<line x1="60" y1="292" x2="840" y2="292" class="hair" stroke-width="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.10s" fill="freeze"/></line>
+<text x="60" y="267" font-size="12" letter-spacing="4" class="cat" opacity="0">DATABASES<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.10s" fill="freeze"/></text>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.25s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="240" y="245" width="101" height="34" rx="17" fill="#c2455a" fill-opacity="0.10" stroke="#c2455a" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="258" cy="262" r="3.2" fill="#c2455a"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="1.95s" repeatCount="indefinite"/></circle>
+  <text x="270" y="267" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">MongoDB</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.40s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="355" y="245" width="109" height="34" rx="17" fill="#c2455a" fill-opacity="0.10" stroke="#c2455a" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="373" cy="262" r="3.2" fill="#c2455a"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="2.10s" repeatCount="indefinite"/></circle>
+  <text x="385" y="267" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Firebase</text>
+</g>
+<g clip-path="url(#c3)"><rect y="242" width="46" height="40" class="sh" transform="skewX(-20)" x="-120">
+  <animate attributeName="x" values="-120;900;900" keyTimes="0;0.35;1" dur="6s" begin="4.70s" repeatCount="indefinite"/></rect></g>
+<line x1="60" y1="346" x2="840" y2="346" class="hair" stroke-width="1" opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.40s" fill="freeze"/></line>
+<text x="60" y="321" font-size="12" letter-spacing="4" class="cat" opacity="0">AI &amp; CLOUD<animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.40s" fill="freeze"/></text>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.55s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="240" y="299" width="117" height="34" rx="17" fill="#7f1d1d" fill-opacity="0.10" stroke="#7f1d1d" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="258" cy="316" r="3.2" fill="#7f1d1d"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="2.25s" repeatCount="indefinite"/></circle>
+  <text x="270" y="321" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">LangChain</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.70s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.70s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="371" y="299" width="150" height="34" rx="17" fill="#7f1d1d" fill-opacity="0.10" stroke="#7f1d1d" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="389" cy="316" r="3.2" fill="#7f1d1d"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="2.40s" repeatCount="indefinite"/></circle>
+  <text x="401" y="321" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Google Gemini</text>
+</g>
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.85s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" from="0 14" to="0 0" dur="0.7s" begin="1.85s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.3 1"/>
+  <rect x="535" y="299" width="126" height="34" rx="17" fill="#7f1d1d" fill-opacity="0.10" stroke="#7f1d1d" stroke-opacity="0.75" stroke-width="1.2"/>
+  <circle cx="553" cy="316" r="3.2" fill="#7f1d1d"><animate attributeName="r" values="3;4.4;3" dur="2.6s" begin="2.55s" repeatCount="indefinite"/></circle>
+  <text x="565" y="321" font-size="14" class="tx" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Cloudinary</text>
+</g>
+<g clip-path="url(#c4)"><rect y="296" width="46" height="40" class="sh" transform="skewX(-20)" x="-120">
+  <animate attributeName="x" values="-120;900;900" keyTimes="0;0.35;1" dur="6s" begin="5.20s" repeatCount="indefinite"/></rect></g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMDNhNmU5Zi02ZDk2LTQ3MzAtYjllOS04MDcxYjRhMDhlYWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGloAE0waeBegHA25lwVw3QAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMTNkZjgxNy0yMzVlLTQyN2EtYmZkZi0yN2VkZDE3NDZlZDJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJlgHB1argUlTz2S11YmgrQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTqOj1yne6CyNO4tQInKA312ipArZLKUCT0vuciCcsimkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKPq5mQj2wZuMB5/wuO32cQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKRK61gyCO7P5NRTLYbnfKjvIWzxNI/0Y9WxzhofIH+aZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTS3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIwM2E2ZTlmLTZkOTYtNDczMC1iOWU5LTgwNzFiNGEwOGVhZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc5NWFkZDE0LTI2ZDktNDIxYi1hN2VhLWIyZGU2MGMzM2NhMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBOo6PXKd7oLI07i1AicoDfXaKkCtkspQJPS+5yIJyyKaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggcyz5Op019xqj6Iye8gkQilbMzkR+0XF3Plui6MuXnl2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg5PdLmqFwJrFLljMdU3B3EM6wCX1QKpQv9ZQ5/exCbRd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGqcioOoZG29MbiFuhFWqHL7u2t3As4+HuSs7kEfbc3HkaWNpOAbB9Rtnp7D7+ls4VB34I/coDKdCW+cD20HRn0=</c2pa:manifest></metadata></svg>
