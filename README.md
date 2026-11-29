@@ -8,19 +8,9 @@
 
 <br/>
 
-<h3 align="center">— ABOUT —</h3>
+<img src="./assets/about.svg" alt="About S Mohammed Asif: full stack developer and M.Tech Software Engineering student at VIT Vellore, focused on LLMs and RAG pipelines. Currently building AI-powered full stack apps. Based in Vellore, India." width="100%" />
 
 </div>
-
-I'm a full stack developer and M.Tech Software Engineering student at VIT Vellore, now in my third year. I build web products end to end, from responsive frontends to Node.js APIs and databases, and I'm now focused on bringing LLMs and RAG pipelines into real applications.
-
-| | |
-|:--|:--|
-| **Currently** | Building AI-powered full stack apps and exploring LangChain workflows |
-| **Learning** | Retrieval-Augmented Generation, vector databases, embeddings |
-| **Building** | Campus-focused marketplaces and student tools |
-| **Based in** | Vellore, India |
-| **Portfolio** | [asif-portfolio-as.vercel.app](https://asif-portfolio-as.vercel.app/) |
 
 <div align="center">
 
