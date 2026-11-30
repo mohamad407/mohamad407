@@ -4,7 +4,7 @@
 
 <br/>
 
-**[PORTFOLIO](https://asif-portfolio-as.vercel.app/)** &nbsp;·&nbsp; **[LINKEDIN](https://www.linkedin.com/in/mohamad-asihf-765a63320)** &nbsp;·&nbsp; **[GITHUB](https://github.com/mohamad407)** &nbsp;·&nbsp; **[EMAIL](mailto:asihfibrahim600@gmail.com)**
+<a href="https://asif-portfolio-as.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-9B1C1C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/mohamad-asihf-765a63320"><img src="https://img.shields.io/badge/LINKEDIN-9B1C1C?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin" /></a> <a href="https://github.com/mohamad407"><img src="https://img.shields.io/badge/GITHUB-9B1C1C?style=for-the-badge&logo=github&logoColor=white" alt="Github" /></a> <a href="mailto:asihfibrahim600@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9B1C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/>
 
@@ -37,28 +37,12 @@
 <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mohamad407&show_icons=true&hide_border=true&bg_color=FFFAF7&title_color=9B1C1C&icon_color=9B1C1C&text_color=2B1515&count_private=true&include_all_commits=true" />
 <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad407&layout=compact&hide_border=true&bg_color=FFFAF7&title_color=9B1C1C&text_color=2B1515&langs_count=6" />
 
-<h3 align="center">— JOURNEY —</h3>
+<img src="./assets/journey.svg" alt="Journey, credentials and contact" width="100%" />
 
 </div>
 
-| | Focus | Milestones |
-|:-:|:------|:-----------|
-| **I** | Foundations | HTML5, CSS3, JavaScript · Node.js and REST API design · MongoDB and Firebase |
-| **II** | Building real products | VMart · Note Share · Freelancing Platform · Cloudinary integration · HackerRank JavaScript certificate |
-| **III** | AI and advanced engineering *(current)* | Google Gemini AI certified · LangChain and RAG · Vector databases and embeddings · AI-powered full stack apps |
-
-**Credentials:** Google Gemini AI Certified Student · HackerRank JavaScript Certificate · M.Tech Software Engineering, VIT Vellore *(in progress)*
-
 <div align="center">
 
-<h3 align="center">— CONNECT —</h3>
-
-Open to collaborating on AI-powered products, full stack projects and hackathons.
-
-**[PORTFOLIO](https://asif-portfolio-as.vercel.app/)** &nbsp;·&nbsp; **[LINKEDIN](https://www.linkedin.com/in/mohamad-asihf-765a63320)** &nbsp;·&nbsp; **[EMAIL](mailto:asihfibrahim600@gmail.com)**
-
-<br/>
-
-*Code with purpose. Build with passion. Learn without limits.*
+<a href="https://asif-portfolio-as.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-9B1C1C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/mohamad-asihf-765a63320"><img src="https://img.shields.io/badge/LINKEDIN-9B1C1C?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin" /></a> <a href="https://github.com/mohamad407"><img src="https://img.shields.io/badge/GITHUB-9B1C1C?style=for-the-badge&logo=github&logoColor=white" alt="Github" /></a> <a href="mailto:asihfibrahim600@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9B1C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
