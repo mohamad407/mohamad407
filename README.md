@@ -32,11 +32,6 @@
 
 <img src="./profile-3d-contrib/profile-red.svg" alt="3D contribution graph" width="100%" />
 
-<br/>
-
-<img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mohamad407&show_icons=true&hide_border=true&bg_color=FFFAF7&title_color=9B1C1C&icon_color=9B1C1C&text_color=2B1515&count_private=true&include_all_commits=true" />
-<img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad407&layout=compact&hide_border=true&bg_color=FFFAF7&title_color=9B1C1C&text_color=2B1515&langs_count=6" />
-
 <img src="./assets/journey.svg" alt="Journey, credentials and contact" width="100%" />
 
 </div>
